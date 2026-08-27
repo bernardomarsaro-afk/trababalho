@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor & Arte - Receita de Risoto</title>
+  <style>
+    :root {
+      --bg-main: #f9f6f0;
+      --card-bg: #ffffff;
+      --primary: #c85a32;
+      --primary-hover: #b04b26;
+      --accent: #556b2f;
+      --text-dark: #2c2523;
+      --text-muted: #6e655f;
+      --border-color: #e8e2d8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: var(--bg-main);
+      color: var(--text-dark);
+      padding: 32px 16px;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 32px auto;
+      padding: 36px 24px;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    header img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      border: 3px solid var(--primary);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+      font-weight: normal;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      font-family: system-ui, -apple-system, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    main {
+      background-color: var(--card-bg);
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 36px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    article {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .artigo-header {
+      text-align: center;
+    }
+
+    .artigo-header h2 {
+      font-size: 1.8rem;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .artigo-autor {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .imagem-materia {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .info-esporte {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      background-color: var(--bg-main);
+      padding: 16px;
+      border-radius: 8px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      text-align: center;
+      border: 1px solid var(--border-color);
+    }
+
+    .secao-esporte {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid var(--primary);
+      border-top: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .secao-esporte h3 {
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      color: var(--primary);
+    }
+
+    ul, ol {
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: var(--text-dark);
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 12px;
+    }
+
+    button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 14px 28px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    button:hover {
+      background-color: var(--primary-hover);
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img 
+      src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=300&q=80" 
+      alt="Chef preparando ingrediente"
+    >
+    <div>
+      <h1>Sabor & Arte</h1>
+      <p>Receitas afetivas, técnicas e segredos da gastronomia</p>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <div class="artigo-header">
+        <h2>Risoto Clássico de Cogumelos e Parmesão</h2>
+        <p class="artigo-autor">Por Chef Helena Silva</p>
+      </div>
+
+      <img 
+        class="imagem-materia" 
+        src="https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?auto=format&fit=crop&w=800&q=80" 
+        alt="Prato com risoto de cogumelos decorado com ervas"
+      >
+
+      <div class="info-esporte">
+        <span>⏱️ Preparo: 35 min</span>
+        <span>🍽️ Porções: 4 pessoas</span>
+        <span>🍳 Nível: Intermediário</span>
+      </div>
+
+      <div class="secao-esporte">
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>300g de arroz arbóreo ou carnaroli</li>
+          <li>200g de cogumelos frescos (shimeji, paris ou portobello) fatiados</li>
+          <li>1 litro de caldo de legumes bem aquecido</li>
+          <li>1/2 xícara de vinho branco seco</li>
+          <li>1 cebola média bem picada e 2 dentes de alho picados</li>
+          <li>100g de queijo parmesão ralado na hora e 2 colheres (sopa) de manteiga gelada</li>
+        </ul>
+      </div>
+
+      <div class="secao-esporte">
+        <h3>Modo de Preparo Passo a Passo</h3>
+        <ol>
+          <li>Em uma frigideira, doure os cogumelos em um fio de azeite e reserve.</li>
+          <li>Na panela principal, refogue a cebola e o alho na manteiga até ficarem transparentes.</li>
+          <li>Adicione o arroz e refogue por 2 minutos até os grãos ficarem levemente translúcidos.</li>
+          <li>Despeje o vinho branco e mexa até que evaporar completamente.</li>
+          <li>Vá adicionando o caldo quente, uma concha por vez, mexendo sempre até o arroz absorver o líquido antes de adicionar a próxima concha.</li>
+          <li>Após ~18 minutos, adicione os cogumelos, desligue o fogo e incorpore a manteiga gelada e o parmesão para dar cremosidade. Servir imediatamente.</li>
+        </ol>
+      </div>
+
+      <div class="btn-container">
+        <button id="btn-reacao">
+          ❤️ Salvar Receita <span id="contador">0</span>
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const botao = document.getElementById("btn-reacao");
+    const contador = document.getElementById("contador");
+
+    botao.addEventListener("click", function() {
+      let valorAtual = Number(contador.textContent);
+      contador.textContent = valorAtual + 1;
+      console.log("Receita favoritada! Total:", valorAtual + 1);
+    });
+  </script>
+
+</body>
+</html>
